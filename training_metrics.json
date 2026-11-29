@@ -1,0 +1,21 @@
+{
+  "validation_samples": 24800,
+  "accuracy": 0.9524596774193549,
+  "precision": 0.898471986417657,
+  "recall": 0.901072705601907,
+  "f1_score": 0.899770466717674,
+  "confusion_matrix": [
+    [
+      18329,
+      598
+    ],
+    [
+      581,
+      5292
+    ]
+  ],
+  "epochs_trained": 10,
+  "batch_size": 256,
+  "train_samples": 99198,
+  "model_path": "ecg_rnn_model.h5"
+}

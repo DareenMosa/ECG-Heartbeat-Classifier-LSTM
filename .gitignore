@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Raw Kaggle dataset files (large CSVs)
+data/*.csv
+data/*.zip
